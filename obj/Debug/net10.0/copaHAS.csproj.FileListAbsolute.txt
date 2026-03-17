@@ -1,0 +1,165 @@
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\appsettings.Development.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\appsettings.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\copaHAS.staticwebassets.endpoints.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\copaHAS.exe
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\copaHAS.deps.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\copaHAS.runtimeconfig.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\copaHAS.pdb
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.csproj.AssemblyReference.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.GeneratedMSBuildEditorConfig.editorconfig
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfoInputs.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfo.cs
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.csproj.CoreCompileInputs.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cs
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\scopedcss\bundle\copaHAS.styles.css
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\staticwebassets.build.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\staticwebassets.development.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\swae.build.ex.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.csproj.Up2Date
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\refint\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.pdb
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\copaHAS.genruntimeconfig.cache
+D:\3AI - KevinKamila\PAM3\Aula02\copaHAS\obj\Debug\net10.0\ref\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\appsettings.Development.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\appsettings.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\copaHAS.staticwebassets.endpoints.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\copaHAS.exe
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\copaHAS.deps.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\copaHAS.runtimeconfig.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\copaHAS.pdb
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.csproj.AssemblyReference.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.GeneratedMSBuildEditorConfig.editorconfig
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfoInputs.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfo.cs
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.csproj.CoreCompileInputs.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cs
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\scopedcss\bundle\copaHAS.styles.css
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\staticwebassets.build.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\staticwebassets.development.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\swae.build.ex.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.csproj.Up2Date
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\refint\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.pdb
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\copaHAS.genruntimeconfig.cache
+D:\3AI - KevinKamila\PAM3\Aula03\copaHAS\obj\Debug\net10.0\ref\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\appsettings.Development.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\appsettings.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.staticwebassets.endpoints.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.exe
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.deps.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.runtimeconfig.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.pdb
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.AssemblyReference.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.GeneratedMSBuildEditorConfig.editorconfig
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfoInputs.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfo.cs
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.CoreCompileInputs.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cs
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\scopedcss\bundle\copaHAS.styles.css
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.development.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\swae.build.ex.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.Up2Date
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\refint\copaHAS.dll
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.pdb
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.genruntimeconfig.cache
+D:\3AI - KevinKamila\PAM3\exercicios\copaHAS\obj\Debug\net10.0\ref\copaHAS.dll
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\appsettings.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.staticwebassets.endpoints.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.exe
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.deps.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.runtimeconfig.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.dll
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.pdb
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\etechas\Downloads\exercicios\copaHAS\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.AssemblyReference.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfoInputs.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfo.cs
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.CoreCompileInputs.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\scopedcss\bundle\copaHAS.styles.css
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.Up2Date
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.dll
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\refint\copaHAS.dll
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.pdb
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.genruntimeconfig.cache
+C:\Users\etechas\Downloads\exercicios\copaHAS\obj\Debug\net10.0\ref\copaHAS.dll
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\appsettings.Development.json
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\appsettings.json
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.staticwebassets.endpoints.json
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.exe
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.deps.json
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.runtimeconfig.json
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.dll
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\copaHAS.pdb
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Downloads\e\exercicios\copaHAS\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.AssemblyReference.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfoInputs.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.AssemblyInfo.cs
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.CoreCompileInputs.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cs
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.MvcApplicationPartsAssemblyInfo.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\scopedcss\bundle\copaHAS.styles.css
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.development.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\swae.build.ex.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.csproj.Up2Date
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.dll
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\refint\copaHAS.dll
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.pdb
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\copaHAS.genruntimeconfig.cache
+D:\Downloads\e\exercicios\copaHAS\obj\Debug\net10.0\ref\copaHAS.dll
